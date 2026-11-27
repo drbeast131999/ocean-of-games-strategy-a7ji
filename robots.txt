@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/ocean-of-games-strategy-a7ji/sitemap.xml
